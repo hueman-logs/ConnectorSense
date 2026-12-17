@@ -49,3 +49,6 @@ Select the serial port connected to your ESP32. The app and firmware were saved 
 **Project status:** Educational prototype / work in progress.
 
 **Author:** [Sanjay Karthigeyan](https://github.com/hueman-logs)
+
+## Archived sensor test
+- [ConnectorTEST.ino](sensor-tests/ConnectorTEST/ConnectorTEST.ino): earlier INA226 bus-register experiment. It uses address `0x40`, unlike the later prototype (`0x44`). This historical sketch is not a verified measurement system.
